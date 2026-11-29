@@ -17,6 +17,9 @@ part of speech, its morphological features and its place in the dependency tree,
 organisations and places. One model of about 90 MB does all of this on the CPU, in about 2.5 milliseconds for a sentence of
 25 words.
 
+The release note, with the method and every result, is on the Lexbound site:
+<https://lexbound.ai/en/lab/research/glossator-dutch-nlp-in-rust>.
+
 <table>
   <tr>
     <td align="center"><h3>89.7</h3>parse accuracy (LAS)<br>on UD Dutch Alpino</td>
@@ -54,6 +57,24 @@ flowchart LR
 | Part of speech and morphology | Universal POS tags and UD features (`VERB`, `Number=Sing\|Tense=Pres`) |
 | Dependency parse | A head and a UD relation for each word (`nsubj`, `obj`, `obl`) |
 | Names | Spans labelled `PER`, `ORG`, `LOC` or `ANON` |
+
+## How the model is built
+
+<p align="center">
+  <img src="docs/architecture.png" width="100%" alt="Diagram of the Glossator model. Three inputs per word (the word itself from a table of 221,745 words, hashed pieces of the word, and its spelling) are joined and pass through two convolution layers, one BiLSTM layer and two transformer layers. Five outputs follow: part of speech, morphology, lemma, names and the dependency parse.">
+</p>
+
+Glossator is an encoder. It reads the sentence once and produces one vector per word, and five small classifiers read those
+vectors. It has no decoder and generates no text.
+
+Each word enters the model in three forms: the word itself, looked up in a table of 221,745 lower-cased words; its pieces of
+three to five letters, hashed into a second table; and its spelling, the first and last eight letters, read by a small
+convolution. The second and the third let the model handle a word that is not in the table. The three are joined and passed
+through two convolution layers, one bidirectional LSTM layer and two transformer layers with four attention heads.
+
+Five outputs sit on top: the part of speech (17 tags), the morphological features (136 sets), the lemma (one of 3,916 rewrite
+rules), the names, and the dependency parse, where a biaffine scorer picks a head for every word and one of 42 relations.
+The model has 22.6 million parameters: the two tables hold 18.4 million of them, and the network itself has 4.2 million.
 
 ## Install
 
@@ -165,5 +186,10 @@ The tokenizer follows spaCy's rules for Dutch; see [THIRD-PARTY.md](THIRD-PARTY.
 ## About Lexbound
 
 Glossator is made by [Lexbound](https://lexbound.ai), which builds AI legal research on European and national law.
+
+- Release note: <https://lexbound.ai/en/lab/research/glossator-dutch-nlp-in-rust>
+- Model: <https://huggingface.co/lexbound/glossator-nl>
+- Lexbound on [LinkedIn](https://www.linkedin.com/company/lexbound), [X](https://x.com/lexboundai),
+  [Bluesky](https://bsky.app/profile/lexbound.ai) and [Hugging Face](https://huggingface.co/lexbound)
 
 Required Notice: Copyright 2026 Lexbound (https://lexbound.ai)
