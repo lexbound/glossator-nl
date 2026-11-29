@@ -7,6 +7,7 @@
   <img alt="Language: Dutch" src="https://img.shields.io/badge/language-Dutch-3B35D4">
   <img alt="Rust 1.88 or later" src="https://img.shields.io/badge/Rust-1.88%2B-3B35D4">
   <img alt="Runs on the CPU" src="https://img.shields.io/badge/runs%20on-CPU-3B35D4">
+  <a href="https://doi.org/10.5281/zenodo.24663187"><img alt="DOI 10.5281/zenodo.24663187" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24663187-3B35D4"></a>
   <a href="#licence-and-commercial-use"><img alt="Licence: noncommercial, commercial licence available" src="https://img.shields.io/badge/licence-noncommercial-3B35D4"></a>
 </p>
 
@@ -182,6 +183,23 @@ Glossator is free for research, teaching and other noncommercial use: the code i
 **For use in a product or a service, a commercial licence is available from Lexbound: write to hello@lexbound.ai.**
 
 The tokenizer follows spaCy's rules for Dutch; see [THIRD-PARTY.md](THIRD-PARTY.md).
+
+## Cite
+
+Murre, D. (2026). *Glossator: a Dutch language pipeline in Rust* (version 0.1.0). Zenodo.
+<https://doi.org/10.5281/zenodo.24663187>
+
+```bibtex
+@software{murre2026glossator,
+  author    = {Murre, Donald},
+  title     = {Glossator: a Dutch language pipeline in Rust},
+  year      = {2026},
+  version   = {0.1.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24663187},
+  url       = {https://doi.org/10.5281/zenodo.24663187}
+}
+```
 
 ## About Lexbound
 

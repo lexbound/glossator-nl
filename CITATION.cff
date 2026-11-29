@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Glossator, please cite it as below."
+type: software
+title: "Glossator: a Dutch language pipeline in Rust"
+version: 0.1.0
+date-released: 2026-11-29
+doi: 10.5281/zenodo.24663187
+url: "https://lexbound.ai/en/lab/research/glossator-dutch-nlp-in-rust"
+repository-code: "https://github.com/lexbound/glossator-nl"
+license: PolyForm-Noncommercial-1.0.0
+authors:
+  - family-names: Murre
+    given-names: Donald
+    orcid: "https://orcid.org/0009-0008-7246-0053"
