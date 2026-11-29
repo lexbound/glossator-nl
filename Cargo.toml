@@ -1,0 +1,32 @@
+[package]
+name = "glossator"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "A Dutch language pipeline in Rust: tokens, sentences, lemmas, parts of speech, morphology, dependency parse and names"
+license-file = "LICENSE"
+repository = "https://github.com/lexbound/glossator-nl"
+homepage = "https://lexbound.ai"
+keywords = ["dutch", "nlp", "parser", "lemmatizer", "ner"]
+categories = ["text-processing", "science"]
+publish = false
+
+[features]
+default = ["download-binaries"]
+# ONNX Runtime fetched by the `ort` build script.
+download-binaries = ["ort/download-binaries"]
+# ONNX Runtime loaded at run time from the library named by ORT_DYLIB_PATH.
+load-dynamic = ["ort/load-dynamic"]
+
+[dependencies]
+anyhow = "1"
+fancy-regex = "0.14"
+ort = { version = "=2.0.0-rc.10", default-features = false, features = ["std"] }
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
