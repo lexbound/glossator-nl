@@ -1,0 +1,65 @@
+1	Maria	Maria	PROPN	_	_	3	nsubj	_	NER=B-PER
+2	Janssens	Janssens	PROPN	_	_	1	flat	_	NER=I-PER
+3	woont	wonen	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	sinds	sinds	ADP	_	_	6	case	_	_
+5	vorig	vorig	ADJ	_	Degree=Pos	6	amod	_	_
+6	jaar	jaar	NOUN	_	Gender=Neut|Number=Sing	3	obl	_	_
+7	in	in	ADP	_	_	8	case	_	_
+8	Antwerpen	Antwerpen	PROPN	_	Gender=Neut|Number=Sing	3	obl	_	SpaceAfter=No|NER=B-LOC
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+1	De	de	DET	_	Definite=Def|PronType=Art	2	det	_	_
+2	bakker	bakker	NOUN	_	Gender=Com|Number=Sing	3	nsubj	_	_
+3	opent	openen	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	elke	elk	DET	_	PronType=Tot	5	det	_	_
+5	ochtend	ochtend	NOUN	_	Gender=Com|Number=Sing	3	obl	_	_
+6	om	om	ADP	_	_	7	case	_	_
+7	zes	zes	NUM	_	ExtPos=PRON	3	obl	_	_
+8	uur	uur	NOUN	_	Gender=Neut|Number=Sing	7	fixed	_	_
+9	zijn	zijn	PRON	_	Person=3|Poss=Yes|PronType=Prs	10	nmod:poss	_	_
+10	winkel	winkel	NOUN	_	Gender=Com|Number=Sing	3	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+1	Volgens	volgens	ADP	_	_	3	case	_	_
+2	het	het	DET	_	Definite=Def|PronType=Art	3	det	_	_
+3	weerbericht	weerbericht	NOUN	_	Gender=Neut|Number=Sing	4	obl	_	_
+4	wordt	worden	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	het	het	PRON	_	Person=3|PronType=Prs	4	nsubj	_	_
+6	morgen	morgen	ADV	_	_	4	advmod	_	_
+7	droog	droog	ADJ	_	Degree=Pos	4	xcomp	_	_
+8	en	en	CCONJ	_	_	9	cc	_	_
+9	zonnig	zonnig	ADJ	_	Degree=Pos	7	conj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+1	Kinderen	kind	NOUN	_	Number=Plur	10	nsubj	_	_
+2	die	die	PRON	_	PronType=Rel	8	nsubj	_	_
+3	in	in	ADP	_	_	5	case	_	_
+4	de	de	DET	_	Definite=Def|PronType=Art	5	det	_	_
+5	zomer	zomer	NOUN	_	Gender=Com|Number=Sing	8	obl	_	_
+6	naar	naar	ADP	_	_	7	case	_	_
+7	zee	zee	NOUN	_	Gender=Com|Number=Sing	8	obl	_	_
+8	gaan	gaan	VERB	_	Mood=Ind|Number=Plur|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	1	punct	_	_
+10	nemen	meenemen	VERB	_	Mood=Ind|Number=Plur|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	vaak	vaak	ADJ	_	Degree=Pos	10	advmod	_	_
+12	een	een	DET	_	Definite=Ind|PronType=Art	13	det	_	_
+13	emmer	emmer	NOUN	_	Gender=Com|Number=Sing	10	obj	_	_
+14	en	en	CCONJ	_	_	16	cc	_	_
+15	een	een	DET	_	Definite=Ind|PronType=Art	16	det	_	_
+16	schep	schep	NOUN	_	Gender=Com|Number=Sing	13	conj	_	_
+17	mee	mee	ADP	_	_	10	compound:prt	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	10	punct	_	_
+
+1	Zij	zij	PRON	_	Case=Nom|Person=3|PronType=Prs	11	nsubj	_	_
+2	heeft	hebben	AUX	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	11	aux	_	_
+3	de	de	DET	_	Definite=Def|PronType=Art	4	det	_	_
+4	brief	brief	NOUN	_	Gender=Com|Number=Sing	11	obj	_	_
+5	gisteren	gisteren	ADV	_	_	11	advmod	_	_
+6	in	in	ADP	_	_	8	case	_	_
+7	de	de	DET	_	Definite=Def|PronType=Art	8	det	_	_
+8	keuken	keuken	NOUN	_	Gender=Com|Number=Sing	11	obl	_	_
+9	op	op	ADP	_	_	10	case	_	_
+10	tafel	tafel	NOUN	_	Gender=Com|Number=Sing	11	obl	_	_
+11	gelegd	leggen	VERB	_	VerbForm=Part	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	11	punct	_	SpaceAfter=No
+
